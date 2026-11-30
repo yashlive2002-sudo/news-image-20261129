@@ -1,0 +1,68 @@
+{
+ "dateLong": "Sunday, November 29, 2026",
+ "footerRegions": "Europe · Americas · Middle East · Africa · Science",
+ "index": [
+  "Spain's right wins 187 seats",
+  "Two tankers hit mines in Hormuz",
+  "Zelenskyy: ceasefire on the line",
+  "Black Friday online sales $13.1B",
+  "El Niño floods kill 34 in Ecuador",
+  "Africa's first Ebola mRNA trial"
+ ],
+ "lead": {
+  "kicker": "Spain — Election",
+  "headline": "SPAIN SWINGS RIGHT",
+  "deck": "PP and Vox win 187 seats, clearing the 176-seat bar. <strong>Sánchez concedes after 8 years</strong> — and the far right joins the government.",
+  "stats": [
+   {
+    "label": "seats, PP + Vox",
+    "value": "187"
+   },
+   {
+    "label": "majority needed",
+    "value": "176"
+   },
+   {
+    "label": "Vox seats",
+    "value": "53"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "kicker": "Middle East · Hormuz",
+   "theme": "me",
+   "headline": "MINES IN THE STRAIT",
+   "big": "2M BARRELS",
+   "body": "Two tankers hit mines in Hormuz; a supertanker with <strong>2M+ barrels</strong> explodes."
+  },
+  {
+   "kicker": "War · Ukraine",
+   "theme": "dip",
+   "headline": "CEASEFIRE ON THE LINE",
+   "big": "101 OF 140",
+   "body": "Zelenskyy offers a ceasefire on the front line as Russia fires <strong>140 drones</strong>."
+  },
+  {
+   "kicker": "Markets · USA",
+   "theme": "mkt",
+   "headline": "RECORD BLACK FRIDAY",
+   "big": "$13.1B",
+   "body": "US online Black Friday sales hit a record <strong>$13.1B</strong>, up 11.1%; S&P +5.6% on the week."
+  },
+  {
+   "kicker": "Climate · Ecuador",
+   "theme": "sci",
+   "headline": "EL NIÑO FLOODS KILL 34",
+   "big": "34 DEAD",
+   "body": "El Niño rains flood coastal Ecuador and Peru; <strong>34 dead</strong> in Ecuador."
+  },
+  {
+   "kicker": "Health · Uganda",
+   "theme": "sci",
+   "headline": "EBOLA MRNA TRIAL BEGINS",
+   "big": "1ST IN AFRICA",
+   "body": "Uganda begins Africa's first <strong>mRNA Ebola vaccine</strong> trial, targeting the Bundibugyo strain."
+  }
+ ]
+}
